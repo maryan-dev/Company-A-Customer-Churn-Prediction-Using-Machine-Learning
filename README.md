@@ -9,7 +9,7 @@
 ![ROC-AUC](https://img.shields.io/badge/ROC--AUC-0.6951-2E7D32)
 ![Account](https://img.shields.io/badge/Account-MaryanDev01-6A1B9A)
 
-[Overview](#-overview) · [Package Contents](#-package-contents) · [Quick Start](#-quick-start) · [Results](#-results) · [Before Submission](#-before-submission) · [Notes](#-notes)
+[Overview](#-overview) · [Package Contents](#-package-contents) · [Quick Start](#-quick-start) · [Results](#-results) · [Notes](#-notes)
 
 </div>
 
