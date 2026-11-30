@@ -1,0 +1,2 @@
+Copy Client.csv and Record.csv from the course ZIP into this folder.
+The notebook and script read telecom/Client.csv and telecom/Record.csv.
